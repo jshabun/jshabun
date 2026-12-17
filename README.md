@@ -4,11 +4,7 @@
 
 <p>📍 Los Angeles &nbsp; · &nbsp; 🎓 UC Riverside, Computer Engineering &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/joshua-shabun/">LinkedIn ↗</a></p>
 
-<p>Software engineer at <strong>Fugo3D</strong>. This is where I put the stuff I build after work.</p>
-
-<p>Lately that’s been a speed camera detector for LA and a mobile app called Pace. Still taking fantasy basketball a little too seriously.</p>
-
-<p>🏁 I drive a blue GR86. Big on BMWs and 911s too.</p>
+<p>Software engineer @ <strong>Fugo3D</strong>. This is where I put the stuff I build after work.</p>
 
 <h2>🕹️ Side projects</h2>
 
