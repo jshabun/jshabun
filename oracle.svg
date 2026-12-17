@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 260" width="310" height="260">
+<title>Oracle — Fantasy basketball</title><defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#49293a"/><stop offset="1" stop-color="#0c1629"/></linearGradient></defs>
+<rect width="310" height="260" rx="18" fill="url(#bg)"/>
+<path d="M28 52h12m-6 -6v12 M256 105h16m-8 -8v16 M271 24h15v15M286 24l-17 17" fill="none" stroke="#ff9464" stroke-width="3"/>
+<g transform="translate(155 77) rotate(-25)" stroke="#271833" stroke-width="5"><circle r="51" fill="#ff9464"/><path d="M-50 0H50 M0 -50V50 M-34 -37Q4 0 -34 37 M34 -37Q-4 0 34 37" fill="none"/></g><path d="M59 115L100 87L131 102L180 63L207 77L251 31M223 31H251V59" fill="none" stroke="#ffebba" stroke-width="7" stroke-linejoin="round"/>
+<g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle"><text x="155" y="175" font-size="30" fill="white" font-weight="700">Oracle</text><text x="155" y="203" font-size="20" fill="#d4dbee">Fantasy basketball</text><text x="155" y="238" font-size="17" fill="#ff9464" font-weight="600">Python • FastAPI • React</text></g></svg>

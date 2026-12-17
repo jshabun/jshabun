@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 260" width="310" height="260">
+<title>LA Speed Cam — Camera detector</title><defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#104451"/><stop offset="1" stop-color="#0c1629"/></linearGradient></defs>
+<rect width="310" height="260" rx="18" fill="url(#bg)"/>
+<path d="M28 52h12m-6 -6v12 M256 105h16m-8 -8v16 M271 24h15v15M286 24l-17 17" fill="none" stroke="#63e1ce" stroke-width="3"/>
+<rect x="71" y="32" width="168" height="96" rx="20" fill="#10182b" stroke="#74dccb" stroke-width="5"/><rect x="84" y="45" width="119" height="70" rx="10" fill="#123746"/><circle cx="144" cy="80" r="27" fill="none" stroke="#63e1ce" stroke-width="3"/><path d="M144 80V53A27 27 0 0 1 168 92Z" fill="#37a89a"/><path d="M144 80L166 64" stroke="#baffed" stroke-width="3"/><circle cx="133" cy="91" r="5" fill="#ffae77"/><circle cx="219" cy="60" r="5" fill="#ffae77"/><path d="M219 81V103" stroke="#5a8592" stroke-width="7" stroke-linecap="round"/>
+<g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle"><text x="155" y="175" font-size="30" fill="white" font-weight="700">LA Speed Cam</text><text x="155" y="203" font-size="20" fill="#d4dbee">Camera detector</text><text x="155" y="238" font-size="17" fill="#63e1ce" font-weight="600">Hardware</text></g></svg>
